@@ -3,20 +3,18 @@
 </p>
 
 <p align="center">
-  Independent research into the nature of consciousness, reality, and the observer.
+  Foundational research on consciousness, perception, and neural decoding.
 </p>
 
 ---
 
-### Mission
+### Overview
 
-**ObserverField** exists to investigate the fundamental question of **consciousness itself**: where subjective awareness comes from, how it relates to deeper physical reality (including quantum mechanics, realism, and anti-realism), and what it means to be an observer.
-
-Brain-computer interfaces and EEG decoding are **not** the final goal — they are our **first experimental stage**, giving us practical, non-invasive instruments to measure brain activity while working toward deeper foundational questions.
+**ObserverField** is an independent research organization studying the mechanisms of conscious awareness and first-person experience. Our current work focuses on non-invasive brain-computer interfaces and visual neural decoding as empirical instruments to investigate how subjective perception maps to measurable brain activity.
 
 ---
 
-### Stage 1 — Current Experimental Programs
+### Current Programs
 
 | Program | Focus | Visibility |
 | :--- | :--- | :--- |
