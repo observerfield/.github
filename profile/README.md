@@ -23,7 +23,7 @@ Non-invasive brain-computer interfaces and visual decoding are our **Phase 1 ins
 | Program | Focus | Visibility |
 | :--- | :--- | :--- |
 | **[BCI](https://github.com/observerfield/BCI)** | Motor-imagery scalp EEG decoding, real-time streaming, and hardware control (Arduino / ESP32) | Public |
-| **[EEGEyes](https://github.com/observerfield/EEGEyes)** | Single-trial (`1-rep`), few-channel (`8-ch`) EEG-to-Image reconstruction and mental imagery | Private *(Active Research)* |
+| **[EEGEyes](https://github.com/observerfield/EEGEyes)** | Single-trial (`1-rep`), few-channel (`8-ch`) EEG-to-Image reconstruction and mental imagery | Public |
 
 ---
 
