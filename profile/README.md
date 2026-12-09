@@ -26,5 +26,5 @@ Non-invasive brain-computer interfaces and visual decoding are our **Phase 1 ins
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/observerfield/.github/main/assets/seal.png" alt="ObserverField Seal" width="120" />
+  <img src="https://raw.githubusercontent.com/observerfield/.github/main/assets/monogram-of.png" alt="ObserverField" width="110" />
 </p>
