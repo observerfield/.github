@@ -23,8 +23,4 @@ Non-invasive brain-computer interfaces and visual decoding are our **Phase 1 ins
 | **[BCI](https://github.com/observerfield/BCI)** | Motor-imagery scalp EEG decoding, real-time streaming, and hardware control (Arduino / ESP32) | Public |
 | **[EEGEyes](https://github.com/observerfield/EEGEyes)** | Single-trial (`1-rep`), few-channel (`8-ch`) EEG-to-Image reconstruction and mental imagery | Public |
 
----
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/observerfield/.github/main/assets/monogram-of.png" alt="ObserverField" width="110" />
-</p>
