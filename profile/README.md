@@ -8,9 +8,11 @@
 
 ---
 
-### Overview
+### Mission
 
-**ObserverField** is an independent research organization studying the mechanisms of conscious awareness and first-person experience. Our current work focuses on non-invasive brain-computer interfaces and visual neural decoding as empirical instruments to investigate how subjective perception maps to measurable brain activity.
+ObserverField researches the origin and structure of consciousness, how first-person awareness relates to physical reality and quantum mechanics, and foundational questions around realism and anti-realism.
+
+Our initial experimental stage uses non-invasive brain-computer interfaces (`BCI` and `EEGEyes`) to measure neural activity, decode motor intent, and reconstruct visual perception and mental imagery—building empirical tools toward a deeper understanding of the observer.
 
 ---
 
