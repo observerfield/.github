@@ -3,20 +3,20 @@
 </p>
 
 <p align="center">
-  Independent research investigating consciousness, first-person subjective experience, and non-invasive brain signal decoding.
+  Independent research into the nature of consciousness, reality, and the observer.
 </p>
 
 ---
 
 ### Mission
 
-**ObserverField** exists to understand consciousness itself — how first-person subjective awareness arises, how internal experience maps to physical neural dynamics, and what separates conscious perception and imagination from unconscious computation.
+**ObserverField** exists to investigate the fundamental question of **consciousness itself**: where subjective awareness comes from, how it relates to deeper physical reality (including quantum mechanics, realism, and anti-realism), and what it means to be an observer.
 
-Non-invasive brain-computer interfaces and visual decoding are our **Phase 1 instruments** toward that deeper question.
+Brain-computer interfaces and EEG decoding are **not** the final goal — they are our **first experimental stage**, giving us practical, non-invasive instruments to measure brain activity while working toward deeper foundational questions.
 
 ---
 
-### Research Programs
+### Stage 1 — Current Experimental Programs
 
 | Program | Focus | Visibility |
 | :--- | :--- | :--- |
