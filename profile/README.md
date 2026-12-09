@@ -2,10 +2,8 @@
   <img src="https://raw.githubusercontent.com/observerfield/.github/main/assets/logo-horizontal.png" alt="ObserverField" width="520" />
 </p>
 
-<h3 align="center">Consciousness Research Institute</h3>
-
 <p align="center">
-  Independent research investigating the nature of consciousness, first-person subjective experience, and non-invasive brain signal decoding.
+  Independent research investigating consciousness, first-person subjective experience, and non-invasive brain signal decoding.
 </p>
 
 ---
